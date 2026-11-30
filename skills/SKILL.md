@@ -6,7 +6,7 @@ Use this package to add authentication and request safeguards to a FastMCP serve
 
 ## Integration
 
-1. Install the distribution with `python -m pip install mcp-bastion-auth`.
+1. Make the MCP Bastion source checkout available in the project; it is not published on PyPI yet.
 2. Configure `MCP_AUTH_KEYS` or `MCP_AUTH_KEYS_FILE`.
 3. Register `MCPAuthMiddleware.from_env()` with `mcp.add_middleware(...)`.
 4. For HTTP deployments, wrap `mcp.http_app()` with `RetryAfterASGIMiddleware` to expose HTTP 429 and `Retry-After`.

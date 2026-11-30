@@ -1,6 +1,6 @@
 # MCP Bastion
 
-[![Tests](https://github.com/Nawfel1235/MCPBastion/actions/workflows/tests.yml/badge.svg)](https://github.com/Nawfel1235/MCPBastion/actions/workflows/tests.yml) [![PyPI version](https://img.shields.io/pypi/v/mcp-bastion-auth)](https://pypi.org/project/mcp-bastion-auth/) [![Python versions](https://img.shields.io/pypi/pyversions/mcp-bastion-auth)](https://pypi.org/project/mcp-bastion-auth/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tests](https://github.com/Nawfel1235/MCPBastion/actions/workflows/tests.yml/badge.svg)](https://github.com/Nawfel1235/MCPBastion/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Authentication and request controls for FastMCP.**
 
@@ -14,9 +14,7 @@ MCP Bastion adds bearer API-key authentication, optional OAuth 2.1 access-token 
 
 ## Installation
 
-```bash
-python -m pip install mcp-bastion-auth
-```
+MCP Bastion is not published on PyPI yet. Use the repository's source checkout and development setup below; the public PyPI installation command will be added when a release is published.
 
 For development:
 
